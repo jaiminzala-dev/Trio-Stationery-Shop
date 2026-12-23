@@ -1,0 +1,18 @@
+# Local environment secrets
+.env
+.env.*
+!.env.example
+
+# User-uploaded content (keep directory placeholder only)
+uploads/products/*
+!uploads/products/.gitkeep
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs and temporary files
+*.log
+*.tmp
